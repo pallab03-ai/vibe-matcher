@@ -1,0 +1,31 @@
+# Environment variables (contains API key - DO NOT COMMIT!)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (compressed datasets only - products.csv WILL be included)
+*.csv.gz
+*.parquet
+
+# Note: products.csv is intentionally NOT ignored and will be committed to Git
